@@ -1,0 +1,11 @@
+.turf-card{padding:0;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.turf-card-img{position:relative;height:200px;overflow:hidden}
+.turf-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.turf-card:hover .turf-card-img img{transform:scale(1.08)}
+.turf-sport-badge{position:absolute;top:.75rem;right:.75rem;background:var(--primary);color:#0a0f1a;padding:.25rem .75rem;border-radius:20px;font-size:.75rem;font-weight:700}
+.turf-card-body{padding:1.25rem;flex:1;display:flex;flex-direction:column}
+.turf-card-body h3{font-size:1.15rem;font-weight:700;margin-bottom:.4rem}
+.turf-location{display:flex;align-items:center;gap:.3rem;color:var(--text3);font-size:.85rem;margin-bottom:auto;padding-bottom:1rem}
+.turf-card-footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--glass-border);padding-top:1rem}
+.turf-price{font-size:1.3rem;font-weight:800;color:var(--primary)}
+.turf-price small{font-size:.75rem;font-weight:400;color:var(--text3)}

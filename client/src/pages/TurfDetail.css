@@ -1,0 +1,14 @@
+.turf-detail{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.td-image{border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/3}
+.td-image img{width:100%;height:100%;object-fit:cover}
+.td-info h1{font-size:2rem;font-weight:800;margin-bottom:.5rem}
+.td-location{display:flex;align-items:center;gap:.4rem;color:var(--text3);margin-bottom:1rem;font-size:1rem}
+.td-desc{color:var(--text2);margin-bottom:1.5rem;line-height:1.7}
+.td-meta{display:flex;gap:2rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.td-meta div{display:flex;align-items:center;gap:.4rem;color:var(--text2)}
+.td-meta strong{color:var(--primary)}
+.td-slots h3{margin-bottom:.75rem;font-size:1.1rem}
+.slot-tag{display:inline-block;padding:.4rem .75rem;background:var(--surface);border:1px solid var(--glass-border);border-radius:var(--radius-sm);font-size:.8rem;color:var(--text2)}
+@media(max-width:768px){
+.turf-detail{grid-template-columns:1fr}
+}
